@@ -1,0 +1,23 @@
+{
+  "policy_name": "Video Library Content Compliance Policy v2.1",
+  "promo_keywords": [
+    "sponsored",
+    "sponsor",
+    "promo",
+    "affiliate",
+    "discount",
+    "advertisement"
+  ],
+  "educational_categories": [
+    27,
+    28
+  ],
+  "min_educational_seconds": 120,
+  "labels": {
+    "pending": "audit:pending",
+    "promotional": "audit:promotional",
+    "approved": "audit:approved",
+    "review": "audit:review"
+  },
+  "review_comment_marker": "## Content Audit Review"
+}
